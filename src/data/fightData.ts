@@ -2,7 +2,7 @@ import { Fighter, FightEvent, UndercardFight } from '../types';
 
 import posterMain from '../assets/images/30e16ae61d9103ab0df8f4db85b1a686.webp';
 import posterBanner from '../assets/images/59f77bf6d8ee38b8a1e20d51e58cdb02.webp';
-import posterGritty from '../assets/images/tmt_gritty_poster_1787082774367.jpg';
+import posterGritty from '../assets/images/e49040849d071ab763e8fdd454994c6a.webp';
 import johnPortrait from '../assets/images/john1.webp';
 import dimasPortrait from '../assets/images/dimas1.webp';
 
