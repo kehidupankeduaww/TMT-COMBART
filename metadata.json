@@ -1,0 +1,6 @@
+{
+  "name": "TMT Combat Sports Fight Poster",
+  "description": "Official Fight Night poster and interactive fight card for TMT Combat Sports Season 1: Komando John Lasela vs Dimas Mukum Nugroho.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
