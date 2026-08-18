@@ -1,6 +1,6 @@
 import { Fighter, FightEvent, UndercardFight } from '../types';
 
-import posterMain from '../assets/images/tmt_fight_poster_1787082748319.jpg';
+import posterMain from '../assets/images/30e16ae61d9103ab0df8f4db85b1a686.webp';
 import posterBanner from '../assets/images/tmt_banner_poster_1787082763034.jpg';
 import posterGritty from '../assets/images/tmt_gritty_poster_1787082774367.jpg';
 import johnPortrait from '../assets/images/john1.webp';
