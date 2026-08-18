@@ -4,7 +4,7 @@ import posterMain from '../assets/images/tmt_fight_poster_1787082748319.jpg';
 import posterBanner from '../assets/images/tmt_banner_poster_1787082763034.jpg';
 import posterGritty from '../assets/images/tmt_gritty_poster_1787082774367.jpg';
 import johnPortrait from '../assets/images/john_fighter_portrait_1787082791184.jpg';
-import dimasPortrait from '../assets/images/dimas_fighter_portrait_1787082805233.jpg';
+import dimasPortrait from '../assets/images/dimas1.webp';
 
 export const POSTERS = [
   {
